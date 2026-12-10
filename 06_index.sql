@@ -1,1 +1,0 @@
-CREATE INDEX IF NOT EXISTS idx_sales_week_sku ON weekly_sales(week_no,sku_id);\nCREATE INDEX IF NOT EXISTS idx_sales_sku_week ON weekly_sales(sku_id,week_no);\n
