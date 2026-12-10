@@ -1,1 +1,0 @@
-# Starter cross-check: compare SQL exports with independently recomputed Python values before claiming full pass.\n
