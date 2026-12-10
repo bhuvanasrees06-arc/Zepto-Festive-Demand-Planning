@@ -1,1 +1,0 @@
-SELECT (SELECT COUNT(*) FROM skus) sku_count,(SELECT COUNT(*) FROM calendar_weeks) calendar_weeks,(SELECT COUNT(*) FROM weekly_sales) sales_rows,(SELECT COUNT(*) FROM committed_orders) committed_skus;\nSELECT COUNT(*) invalid_stockout_days FROM weekly_sales WHERE stockout_days NOT BETWEEN 0 AND 7;\n
