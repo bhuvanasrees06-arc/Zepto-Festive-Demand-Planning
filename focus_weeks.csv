@@ -1,0 +1,241 @@
+week_no,season,sku_id,sku_name,category,unit_price_inr,lead_time_days,units_sold,stockout_days,committed_weekly_units
+77,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,1035,0,2300
+77,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,848,0,1900
+77,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,600,0,1400
+77,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,411,0,1100
+77,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,791,0,1450
+77,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,675,0,1500
+77,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,317,0,700
+77,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,259,0,540
+77,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1839,0,2450
+77,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,2379,0,3700
+77,Regular,11,Cola 2 L,Snacks & Beverages,95,2,1926,0,2900
+77,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,530,3,1200
+77,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,367,0,1330
+77,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,268,0,700
+77,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,175,0,500
+77,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,351,0,900
+77,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,1105,0,3200
+77,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,155,0,400
+77,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,1314,0,3100
+77,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,830,0,1900
+78,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,890,0,2300
+78,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,771,0,1900
+78,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,595,0,1400
+78,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,537,0,1100
+78,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,727,0,1450
+78,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,729,0,1500
+78,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,367,0,700
+78,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,272,0,540
+78,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1715,0,2450
+78,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,1876,0,3700
+78,Regular,11,Cola 2 L,Snacks & Beverages,95,2,2086,0,2900
+78,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,854,0,1200
+78,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,435,0,1330
+78,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,206,0,700
+78,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,191,0,500
+78,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,371,0,900
+78,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,975,0,3200
+78,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,150,0,400
+78,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,753,3,3100
+78,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,782,0,1900
+79,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,859,0,2300
+79,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,833,0,1900
+79,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,542,0,1400
+79,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,420,0,1100
+79,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,719,0,1450
+79,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,600,0,1500
+79,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,341,0,700
+79,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,281,0,540
+79,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1845,0,2450
+79,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,2594,0,3700
+79,Regular,11,Cola 2 L,Snacks & Beverages,95,2,2069,0,2900
+79,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,940,0,1200
+79,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,395,0,1330
+79,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,204,1,700
+79,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,198,0,500
+79,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,367,0,900
+79,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,1175,0,3200
+79,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,168,0,400
+79,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,817,3,3100
+79,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,842,0,1900
+80,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,1095,0,2300
+80,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,749,0,1900
+80,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,575,0,1400
+80,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,512,0,1100
+80,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,737,0,1450
+80,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,648,0,1500
+80,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,322,0,700
+80,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,204,1,540
+80,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1685,0,2450
+80,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,2663,0,3700
+80,Regular,11,Cola 2 L,Snacks & Beverages,95,2,1940,0,2900
+80,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,863,0,1200
+80,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,417,0,1330
+80,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,259,0,700
+80,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,176,0,500
+80,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,327,0,900
+80,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,785,1,3200
+80,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,152,0,400
+80,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,1273,0,3100
+80,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,924,0,1900
+81,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,983,0,2300
+81,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,773,0,1900
+81,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,634,0,1400
+81,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,514,0,1100
+81,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,742,0,1450
+81,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,675,0,1500
+81,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,315,0,700
+81,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,321,0,540
+81,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1538,0,2450
+81,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,1473,3,3700
+81,Regular,11,Cola 2 L,Snacks & Beverages,95,2,2069,0,2900
+81,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,800,0,1200
+81,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,431,0,1330
+81,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,300,0,700
+81,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,185,0,500
+81,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,327,0,900
+81,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,1020,0,3200
+81,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,161,0,400
+81,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,1551,0,3100
+81,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,822,0,1900
+82,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,1134,0,2300
+82,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,870,0,1900
+82,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,610,0,1400
+82,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,468,0,1100
+82,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,764,0,1450
+82,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,622,0,1500
+82,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,362,0,700
+82,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,315,0,540
+82,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1892,0,2450
+82,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,2346,0,3700
+82,Regular,11,Cola 2 L,Snacks & Beverages,95,2,1870,0,2900
+82,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,1031,0,1200
+82,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,449,0,1330
+82,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,288,0,700
+82,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,165,0,500
+82,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,240,2,900
+82,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,1021,0,3200
+82,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,136,1,400
+82,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,1408,0,3100
+82,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,821,0,1900
+83,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,925,0,2300
+83,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,756,0,1900
+83,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,622,0,1400
+83,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,556,0,1100
+83,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,695,0,1450
+83,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,651,0,1500
+83,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,372,0,700
+83,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,236,0,540
+83,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1814,0,2450
+83,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,2640,0,3700
+83,Regular,11,Cola 2 L,Snacks & Beverages,95,2,2096,0,2900
+83,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,956,0,1200
+83,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,359,0,1330
+83,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,275,0,700
+83,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,240,0,500
+83,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,349,0,900
+83,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,1044,0,3200
+83,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,155,0,400
+83,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,1245,0,3100
+83,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,830,0,1900
+84,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,1116,0,2300
+84,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,858,0,1900
+84,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,596,0,1400
+84,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,520,0,1100
+84,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,844,0,1450
+84,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,585,1,1500
+84,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,353,0,700
+84,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,288,0,540
+84,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1666,0,2450
+84,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,2337,0,3700
+84,Regular,11,Cola 2 L,Snacks & Beverages,95,2,1946,0,2900
+84,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,884,0,1200
+84,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,388,0,1330
+84,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,150,3,700
+84,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,194,0,500
+84,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,315,0,900
+84,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,1047,0,3200
+84,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,164,0,400
+84,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,1300,0,3100
+84,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,818,0,1900
+85,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,1054,0,2300
+85,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,818,0,1900
+85,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,629,0,1400
+85,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,473,0,1100
+85,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,675,0,1450
+85,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,577,0,1500
+85,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,429,0,700
+85,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,271,0,540
+85,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1947,0,2450
+85,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,2370,0,3700
+85,Regular,11,Cola 2 L,Snacks & Beverages,95,2,2029,0,2900
+85,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,809,0,1200
+85,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,439,0,1330
+85,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,248,0,700
+85,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,191,0,500
+85,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,322,0,900
+85,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,1041,0,3200
+85,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,143,0,400
+85,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,1164,2,3100
+85,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,708,0,1900
+86,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,1015,0,2300
+86,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,768,0,1900
+86,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,665,0,1400
+86,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,500,0,1100
+86,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,691,0,1450
+86,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,657,0,1500
+86,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,349,0,700
+86,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,177,3,540
+86,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1789,0,2450
+86,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,2284,0,3700
+86,Regular,11,Cola 2 L,Snacks & Beverages,95,2,1730,0,2900
+86,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,895,0,1200
+86,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,399,0,1330
+86,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,278,0,700
+86,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,190,0,500
+86,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,344,0,900
+86,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,1082,0,3200
+86,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,153,0,400
+86,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,1409,0,3100
+86,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,722,0,1900
+87,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,997,0,2300
+87,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,882,0,1900
+87,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,633,0,1400
+87,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,496,0,1100
+87,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,650,0,1450
+87,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,733,0,1500
+87,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,359,0,700
+87,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,247,0,540
+87,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1810,0,2450
+87,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,2146,0,3700
+87,Regular,11,Cola 2 L,Snacks & Beverages,95,2,1987,0,2900
+87,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,971,0,1200
+87,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,415,0,1330
+87,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,223,0,700
+87,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,195,0,500
+87,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,282,0,900
+87,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,1085,0,3200
+87,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,162,0,400
+87,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,1315,0,3100
+87,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,849,0,1900
+88,Regular,1,Kaju Katli 250 g,Sweets & Mithai,320,3,964,0,2300
+88,Regular,2,Soan Papdi 500 g,Sweets & Mithai,210,3,837,0,1900
+88,Regular,3,Gulab Jamun Tin 1 kg,Sweets & Mithai,260,4,564,0,1400
+88,Regular,4,Motichoor Ladoo 500 g,Sweets & Mithai,280,3,459,0,1100
+88,Regular,5,Almonds 500 g,Dry Fruits & Gifting,480,5,837,0,1450
+88,Regular,6,Cashew Nuts 500 g,Dry Fruits & Gifting,520,5,654,1,1500
+88,Regular,7,Assorted Dry Fruit Box 1 kg,Dry Fruits & Gifting,990,6,363,0,700
+88,Regular,8,Pistachio 250 g,Dry Fruits & Gifting,450,5,238,0,540
+88,Regular,9,Namkeen Mix 400 g,Snacks & Beverages,140,2,1932,0,2450
+88,Regular,10,Potato Chips Family Pack,Snacks & Beverages,60,2,2412,0,3700
+88,Regular,11,Cola 2 L,Snacks & Beverages,95,2,2026,0,2900
+88,Regular,12,Roasted Makhana 100 g,Snacks & Beverages,120,2,936,0,1200
+88,Regular,13,Diya Set (12 pcs),Pooja & Decor,99,4,431,0,1330
+88,Regular,14,Rangoli Colour Pack,Pooja & Decor,75,4,207,0,700
+88,Regular,15,Pooja Thali Set,Pooja & Decor,349,5,172,0,500
+88,Regular,16,LED Fairy Lights 10 m,Pooja & Decor,299,6,301,0,900
+88,Regular,17,Incense Sticks (6 packs),Pooja & Decor,110,3,1047,0,3200
+88,Regular,18,Toran Door Hanging,Pooja & Decor,199,5,159,0,400
+88,Regular,19,Ghee 1 L,Sweets & Mithai,640,4,1233,0,3100
+88,Regular,20,Dates 500 g,Dry Fruits & Gifting,260,4,891,0,1900

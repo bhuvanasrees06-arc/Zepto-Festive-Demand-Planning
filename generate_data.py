@@ -1,0 +1,1 @@
+# Deterministic simulated dataset; seed 2026. See README for methodology and provenance.\n
