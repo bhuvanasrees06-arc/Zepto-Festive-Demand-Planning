@@ -1,0 +1,1 @@
+SELECT COUNT(*) sku_count FROM skus;\nSELECT COUNT(*) calendar_weeks FROM calendar_weeks;\nSELECT COUNT(*) sales_rows FROM weekly_sales;\nSELECT season,ROUND(100.0*SUM(stockout_days>0)/COUNT(*),2) stockout_incidence_pct FROM weekly_sales JOIN calendar_weeks USING(week_no) GROUP BY season;\n

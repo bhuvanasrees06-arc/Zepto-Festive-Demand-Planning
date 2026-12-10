@@ -1,0 +1,1 @@
+SELECT s.sku_id,s.sku_name,s.category,AVG(ws.units_sold) baseline_units FROM weekly_sales ws JOIN skus s USING(sku_id) WHERE ws.week_no BETWEEN 77 AND 88 AND ws.stockout_days=0 GROUP BY s.sku_id,s.sku_name,s.category;\n
